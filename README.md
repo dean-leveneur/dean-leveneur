@@ -3,7 +3,25 @@
 # Salut, moi c'est Dean Leveneur 👋
 ### 🎓 Élève-Ingénieur en Informatique à l'INSA Lyon (3IF)
 
+🔎 **Je recherche un stage Bac+3 — 9 à 14 semaines, de juin à septembre 2027, à Lyon.**
+📫 Voir mon portfolio : **[dean-leveneur.github.io/portfolio](https://dean-leveneur.github.io/portfolio/)**
+
 </div>
+
+---
+
+## 🛠️ Technos
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C/C++](https://img.shields.io/badge/C_C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+Python · C / C++ · Flask · Flutter · Arduino / ESP32 · Docker · Git · Linux · SQL
 
 ---
 
@@ -12,17 +30,17 @@
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center"><a href="https://github.com/dean-leveneur/escablind">🧗 EscaBlind</a></h3>
+      <h3 align="center"><a href="https://github.com/dean-leveneur/RunMail">📧 RunMail</a></h3>
       <p align="center">
-        <b>Guidage Audio & Haptique pour Escalade</b><br>
-        <img src="https://img.shields.io/badge/Arduino/ESP32-00979D?style=flat-square">
-        <img src="https://img.shields.io/badge/BLE_4.2-0082FC?style=flat-square">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square">
+        <b>Assistant de Réponse aux E-mails (IA)</b><br>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square">
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square">
+        <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square">
       </p>
       <ul>
-        <li>Prototype de guidage audio/haptique pour personnes malvoyantes sur mur d'escalade.</li>
-        <li>Firmware embarqué Arduino/ESP32 et communication BLE.</li>
-        <li>Application mobile Flutter avec retour vocal.</li>
+        <li>Outil proposé et développé en stage chez RunHélico : lecture IMAP, brouillons par IA, envoi SMTP.</li>
+        <li>Interface web Flask de contrôle des réponses.</li>
+        <li>Utilisé en conditions réelles pendant le stage, environ 50 e-mails par jour.</li>
       </ul>
     </td>
     <td width="50%">
@@ -34,13 +52,27 @@
         <img src="https://img.shields.io/badge/Dijkstra_/_A*-FF6F00?style=flat-square">
       </p>
       <ul>
-        <li>Simulateur de routage réseau interactif en Python (Tkinter).</li>
+        <li>Simulateur de routage réseau interactif en Python (Tkinter) ; graphes importés depuis un fichier Excel/CSV saisi par l'utilisateur.</li>
         <li>Visualisation de graphes et test d'algorithmes (BFS, DFS, Dijkstra, A*).</li>
-        <li>Simulation de pannes de routeurs et de liaisons.</li>
+        <li>Simulation de pannes de routeurs et de liaisons, avec recalcul des chemins.</li>
       </ul>
     </td>
   </tr>
   <tr>
+    <td width="50%">
+      <h3 align="center"><a href="https://github.com/dean-leveneur/escablind">🧗 EscaBlind</a></h3>
+      <p align="center">
+        <b>Guidage Audio & Haptique pour Escalade</b><br>
+        <img src="https://img.shields.io/badge/Arduino/ESP32-00979D?style=flat-square">
+        <img src="https://img.shields.io/badge/BLE_4.2-0082FC?style=flat-square">
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square">
+      </p>
+      <ul>
+        <li>Prototype de guidage audio/haptique pour personnes malvoyantes sur mur d'escalade (équipe de 4).</li>
+        <li>Firmware embarqué Arduino/ESP32 et communication BLE.</li>
+        <li>Application mobile Flutter avec retour vocal, testée sur un mur d'escalade.</li>
+      </ul>
+    </td>
     <td width="50%">
       <h3 align="center"><a href="https://github.com/dean-leveneur/double-pendulum">🌀 Double Pendule</a></h3>
       <p align="center">
@@ -55,22 +87,10 @@
         <li>Conception d'un banc d'essai physique en MDF.</li>
       </ul>
     </td>
-    <td width="50%">
-      <h3 align="center"><a href="https://github.com/dean-leveneur/RunMail">📧 RunMail</a></h3>
-      <p align="center">
-        <b>Assistant de Réponse aux E-mails</b><br>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square">
-        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square">
-        <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square">
-      </p>
-      <ul>
-        <li>Outil de lecture et de génération de propositions de réponses par e-mail.</li>
-        <li>Connexion IMAP, création de brouillons et envoi SMTP.</li>
-        <li>Interface web simple développée avec Flask.</li>
-      </ul>
-    </td>
   </tr>
 </table>
+
+> 📦 **Aussi : application de gestion de stock et de ventes** (Glide, no-code) — suivi du stock, des ventes, du chiffre d'affaires (environ 50 000 €) et des marges, utilisée chaque jour par son gérant. Voir la fiche projet sur [mon portfolio](https://dean-leveneur.github.io/portfolio/projets/inventory-app).
 
 ---
 
