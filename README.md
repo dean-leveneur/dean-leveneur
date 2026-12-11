@@ -3,7 +3,7 @@
 # Salut, moi c'est Dean Leveneur 👋
 ### 🎓 Élève-Ingénieur en Informatique à l'INSA Lyon (3IF)
 
-🔎 **Je recherche un stage Bac+3 — 9 à 14 semaines, de juin à septembre 2027, à Lyon.**
+🔎 **Je recherche un stage Bac+3 : 9 à 14 semaines, de juin à septembre 2027, à Lyon.**
 📫 Voir mon portfolio : **[dean-leveneur.github.io/portfolio](https://dean-leveneur.github.io/portfolio/)**
 
 </div>
@@ -90,7 +90,7 @@ Python · C / C++ · Flask · Flutter · Arduino / ESP32 · Docker · Git · Lin
   </tr>
 </table>
 
-> 📦 **Aussi : application de gestion de stock et de ventes** (Glide, no-code) — suivi du stock, des ventes, du chiffre d'affaires (environ 50 000 €) et des marges, utilisée chaque jour par son gérant. Voir la fiche projet sur [mon portfolio](https://dean-leveneur.github.io/portfolio/projets/inventory-app).
+> 📦 **Aussi : application de gestion de stock et de ventes** (Glide, no-code), suivi du stock, des ventes, du chiffre d'affaires (environ 50 000 €) et des marges, utilisée chaque jour par son gérant. Voir la fiche projet sur [mon portfolio](https://dean-leveneur.github.io/portfolio/projets/inventory-app).
 
 ---
 
