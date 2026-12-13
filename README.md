@@ -3,8 +3,8 @@
 # Salut, moi c'est Dean Leveneur 👋
 ### 🎓 Élève-Ingénieur en Informatique à l'INSA Lyon (3IF)
 
-🔎 **Je recherche un stage Bac+3 : 9 à 14 semaines, de juin à septembre 2027, à Lyon.**
-📫 Voir mon portfolio : **[dean-leveneur.github.io/portfolio](https://dean-leveneur.github.io/portfolio/)**
+🔎 **Je recherche un stage 3A en développement, data et IA appliquée : 9 à 14 semaines, de juin à septembre 2027, à Lyon.**
+📫 Portfolio : **[dean-leveneur.github.io/portfolio](https://dean-leveneur.github.io/portfolio/)** · LinkedIn : **[linkedin.com/in/dean-leveneur](https://www.linkedin.com/in/dean-leveneur)**
 
 </div>
 
