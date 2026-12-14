@@ -90,7 +90,7 @@ Python · C / C++ · Flask · Flutter · Arduino / ESP32 · Docker · Git · Lin
   </tr>
 </table>
 
-> 📦 **Aussi : application de gestion de stock et de ventes** (Glide, no-code), suivi du stock, des ventes, du chiffre d'affaires (environ 50 000 €) et des marges, utilisée chaque jour par son gérant. Voir la fiche projet sur [mon portfolio](https://dean-leveneur.github.io/portfolio/projets/inventory-app).
+> 📦 **Aussi : application de gestion de stock et de ventes** (Glide, no-code), conçue pour un commerce familial, suivi du stock, des ventes, de plus de 50 000 € de chiffre d'affaires suivi et des marges, utilisée chaque jour par son gérant. Voir la fiche projet sur [mon portfolio](https://dean-leveneur.github.io/portfolio/projets/inventory-app).
 
 ---
 
